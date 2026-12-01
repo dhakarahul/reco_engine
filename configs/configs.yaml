@@ -1,0 +1,26 @@
+project:
+  name: "recoengine"
+  version: "1.0.0"
+  seed: 42
+
+data:
+  raw_dir: "data/raw"
+  processed_dir: "data/processed"
+  movielens_url: "https://files.grouplens.org/datasets/movielens/ml-100k.zip"
+  dataset_name: "ml-100k"
+  
+splits:
+  train_ratio: 0.80
+  val_ratio: 0.10
+  test_ratio: 0.10
+  relevance_rating_threshold: 4.0
+
+candidate_generation:
+  top_n_candidates: 100
+  embedding_dim: 32
+
+serving:
+  host: "127.0.0.1"
+  port: 8000
+  default_k: 10
+  max_k: 50
